@@ -12,7 +12,7 @@ function Footer() {
           <p>Thoughtful technology. Practical solutions.</p>
         </div>
 
-        <a href="mailto:YOUR_EMAIL@example.com" className="footer-email">
+        <a href="mailto:sjamerahkhalid@gmail.com" className="footer-email">
           Get in touch <ArrowUpRight size={16} />
         </a>
       </div>
