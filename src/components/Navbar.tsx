@@ -56,7 +56,7 @@ function Navbar() {
         </button>
       </nav>
 
-      <a href="mailto:YOUR_EMAIL@example.com" className="nav-cta">
+      <a href="mailto:sjamerahkhalid@gmail.com" className="nav-cta">
         Let's talk <ArrowUpRight size={16} />
       </a>
     </header>
