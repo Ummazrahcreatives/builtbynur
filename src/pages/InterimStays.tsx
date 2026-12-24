@@ -17,11 +17,11 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import Reveal from '../components/Reveal'
-import requestFormImage from '../assets/interim-stays/request-form.png'
-import dashboardImage from '../assets/interim-stays/dashboard.png'
-import enquiriesProposalsImage from '../assets/interim-stays/enquiries-proposals.png'
-import profileSettingsImage from '../assets/interim-stays/profile-settings.png'
-import propertyManagementImage from '../assets/interim-stays/property-management.png'
+import requestFormImage from '../assets/workforce-platform/request-form.png'
+import dashboardImage from '../assets/workforce-platform/dashboard.png'
+import enquiriesProposalsImage from '../assets/workforce-platform/enquiries-proposals.png'
+import profileSettingsImage from '../assets/workforce-platform/profile-settings.png'
+import propertyManagementImage from '../assets/workforce-platform/property-management.png'
 
 import {
   SiReact,

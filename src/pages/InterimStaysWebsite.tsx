@@ -18,10 +18,10 @@ import {
 } from 'lucide-react'
 import Reveal from '../components/Reveal'
 
-import guideRequestEnglish from '../assets/interim-stays-website/guide-request-english.webp'
-import guideRequestPolish from '../assets/interim-stays-website/guide-request-polish.webp'
-import guideEmailEnglish from '../assets/interim-stays-website/guide-email-english.webp'
-import guideEmailPolish from '../assets/interim-stays-website/guide-email-polish.webp'
+import guideRequestEnglish from '../assets/workforce-website/guide-request-english.webp'
+import guideRequestPolish from '../assets/workforce-website/guide-request-polish.webp'
+import guideEmailEnglish from '../assets/workforce-website/guide-email-english.webp'
+import guideEmailPolish from '../assets/workforce-website/guide-email-polish.webp'
 
 const contributions = [
   {

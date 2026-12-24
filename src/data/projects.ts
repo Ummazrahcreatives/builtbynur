@@ -1,9 +1,9 @@
 
-import dashboardImage from '../assets/interim-stays/dashboard.png'
+import dashboardImage from '../assets/workforce-platform/dashboard.png'
 import aiCustomerJourneyImage from '../assets/ai-customer-journey/workflow-overview.webp'
 import lumiereImage from '../assets/lumiere/lumiere-preview.webp'
 import aiClientAcquisitionImage from '../assets/ai-client-acquisition/make-automation.webp'
-import guideRequestEnglish from '../assets/interim-stays-website/guide-request-english.webp'
+import guideRequestEnglish from '../assets/workforce-website/guide-request-english.webp'
 
 export const projects = [
   {
@@ -20,7 +20,7 @@ export const projects = [
       'PostgreSQL',
     ],
     image: dashboardImage,
-    link: '/projects/interim-stays',
+    link: '/projects/workforce-platform',
   },
   {
     number: '02',
@@ -35,7 +35,7 @@ export const projects = [
       'Forms & Workflows',
     ],
     image: guideRequestEnglish,
-    link: '/projects/interim-stays-website',
+    link: '/projects/workforce-website',
   },
   {
     number: '03',

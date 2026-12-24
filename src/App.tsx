@@ -24,12 +24,12 @@ function App() {
         <Route path="/" element={<Home />} />
 
         <Route
-          path="/projects/interim-stays"
+          path="/projects/workforce-platform"
           element={<InterimStays />}
         />
 
         <Route
-          path="/projects/interim-stays-website"
+          path="/projects/workforce-website"
           element={<InterimStaysWebsite />}
         />
 
