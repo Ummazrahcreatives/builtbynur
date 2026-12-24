@@ -1,0 +1,183 @@
+
+/* =========================================================
+   INTERIM STAYS — GOHIGHLEVEL CASE STUDY BRAND THEME
+   Scoped to .interim-brand only
+========================================================= */
+
+.interim-brand {
+  --is-cream: #FFF7E2;
+  --is-burgundy: #3B090B;
+  --is-wine: #6B3030;
+  --is-gold: #C5A875;
+  --is-text: #493735;
+  --is-muted: #806D64;
+  --is-border: #E7D8BE;
+  --is-surface: #FFFCF3;
+
+  background: var(--is-cream);
+  color: var(--is-text);
+}
+
+.interim-brand .case-study-hero {
+  background: var(--is-burgundy);
+  border-color: var(--is-burgundy);
+  border-radius: 0;
+  color: var(--is-cream);
+}
+
+.interim-brand .case-study-hero h1,
+.interim-brand .case-study-hero h1 span {
+  color: var(--is-cream);
+}
+
+.interim-brand .case-study-hero h1 span {
+  color: var(--is-gold);
+}
+
+.interim-brand .case-study-intro {
+  color: #EADCCB;
+}
+
+.interim-brand .case-study-hero .back-link {
+  color: #EADCCB;
+}
+
+.interim-brand .case-study-hero .back-link:hover {
+  color: var(--is-gold);
+}
+
+.interim-brand .case-study-meta span {
+  color: var(--is-gold);
+}
+
+.interim-brand .case-study-meta p {
+  color: var(--is-cream);
+}
+
+.interim-brand .case-study-section {
+  border-bottom-color: var(--is-border);
+}
+
+.interim-brand .case-study-section h2 {
+  color: var(--is-burgundy);
+}
+
+.interim-brand .case-study-section h2 span {
+  color: var(--is-wine);
+}
+
+.interim-brand .case-study-section > p {
+  color: var(--is-muted);
+}
+
+.interim-brand .eyebrow {
+  color: var(--is-wine);
+}
+
+.interim-brand .case-study-highlight {
+  background: #F2E6CD;
+  border-color: var(--is-border);
+}
+
+.interim-brand .case-study-highlight-icon {
+  background: var(--is-burgundy);
+  color: var(--is-cream);
+}
+
+.interim-brand .case-study-highlight h3,
+.interim-brand .case-study-contribution h3,
+.interim-brand .case-study-feature-list h3,
+.interim-brand .technology-group-title {
+  color: var(--is-burgundy);
+}
+
+.interim-brand .case-study-highlight p,
+.interim-brand .case-study-feature-list p,
+.interim-brand .case-study-contribution p {
+  color: var(--is-muted);
+}
+
+.interim-brand .case-study-contribution {
+  background: var(--is-surface);
+  border-color: var(--is-border);
+  border-radius: 8px;
+}
+
+.interim-brand .case-study-contribution:hover {
+  box-shadow: 0 14px 30px rgba(59, 9, 11, 0.10);
+}
+
+.interim-brand .case-study-contribution-top {
+  color: var(--is-wine);
+}
+
+.interim-brand .case-study-feature-list {
+  border-top-color: var(--is-border);
+}
+
+.interim-brand .case-study-feature-list article {
+  border-bottom-color: var(--is-border);
+}
+
+.interim-brand .case-study-feature-icon {
+  color: var(--is-wine);
+  background: #F2E6CD;
+}
+
+.interim-brand .technology-item {
+  background: var(--is-surface);
+  border-color: var(--is-border);
+  color: var(--is-wine);
+}
+
+.interim-brand .technology-item span {
+  color: var(--is-text);
+}
+
+.interim-brand .case-study-tags span {
+  color: var(--is-wine);
+  border-color: var(--is-border);
+  background: var(--is-surface);
+}
+
+.interim-brand .case-study-reflection {
+  background: #F2E6CD;
+  border-color: var(--is-border);
+  border-radius: 8px;
+}
+
+.interim-brand .case-study-reflection h2 {
+  color: var(--is-burgundy);
+}
+
+.interim-brand .case-study-section a {
+  color: var(--is-wine);
+}
+
+.interim-brand .case-study-section a:hover {
+  color: var(--is-burgundy);
+}
+
+.interim-brand .case-study-next {
+  background: var(--is-burgundy);
+  color: var(--is-cream);
+}
+
+.interim-brand .case-study-next p,
+.interim-brand .case-study-next h2 {
+  color: var(--is-cream);
+}
+
+.interim-brand .case-study-next a {
+  color: var(--is-gold);
+}
+
+.interim-brand .case-study-next a:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+  .interim-brand .case-study-contributions {
+    grid-template-columns: 1fr;
+  }
+}
