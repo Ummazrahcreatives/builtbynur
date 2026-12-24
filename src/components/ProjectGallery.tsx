@@ -2,10 +2,10 @@
 import { useState } from 'react'
 import { X, ZoomIn } from 'lucide-react'
 
-import dashboardImage from '../assets/interim-stays/dashboard.png'
-import propertyManagementImage from '../assets/interim-stays/property-management.png'
-import profileSettingsImage from '../assets/interim-stays/profile-settings.png'
-import enquiriesProposalsImage from '../assets/interim-stays/enquiries-proposals.png'
+import dashboardImage from '../assets/workforce-platform/dashboard.png'
+import propertyManagementImage from '../assets/workforce-platform/property-management.png'
+import profileSettingsImage from '../assets/workforce-platform/profile-settings.png'
+import enquiriesProposalsImage from '../assets/workforce-platform/enquiries-proposals.png'
 
 const galleryItems = [
   {
