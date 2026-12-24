@@ -144,7 +144,7 @@ function InterimStays() {
           </div>
           <div>
             <span>PROJECT PERIOD</span>
-            <p>October–December 2026</p>
+            <p>November 2026</p>
           </div>
         </div>
       </section>
