@@ -12,7 +12,7 @@ import AIClientAcquisition from './pages/AIClientAcquisition'
 import Lumiere from './pages/Lumiere'
 import AICustomerJourney from './pages/AICustomerJourney'
 import BusinessWorkflows from './pages/BusinessWorkflows'
-
+import Intro from './pages/Intro'
 import './App.css'
 
 function App() {
@@ -21,7 +21,8 @@ function App() {
       <Navbar />
 
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Intro />} />
+<Route path="/portfolio" element={<Home />} />
 
         <Route
           path="/projects/workforce-platform"

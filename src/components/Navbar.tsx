@@ -13,18 +13,20 @@ function Navbar() {
   const goToSection = (section: string) => {
     closeMenu()
 
-    if (location.pathname === '/') {
+    if (location.pathname === '/portfolio') {
       document.getElementById(section)?.scrollIntoView({
         behavior: 'smooth',
       })
     } else {
-      navigate('/', { state: { scrollTo: section } })
+      navigate('/portfolio', {
+        state: { scrollTo: section },
+      })
     }
   }
 
   return (
     <header className="navbar">
-      <Link to="/" className="nav-logo" onClick={closeMenu}>
+      <Link to="/portfolio" className="nav-logo" onClick={closeMenu}>
         BuiltbyNur<span>.</span>
       </Link>
 
@@ -39,7 +41,7 @@ function Navbar() {
       </button>
 
       <nav className={`nav-links ${menuOpen ? 'nav-links-open' : ''}`}>
-        <NavLink to="/" onClick={closeMenu}>
+        <NavLink to="/portfolio" onClick={closeMenu}>
           Home
         </NavLink>
 

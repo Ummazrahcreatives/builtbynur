@@ -1,6 +1,6 @@
 
 import profilePhoto from '../assets/profile/nur-profile.jpg'
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 
 import {
@@ -9,6 +9,7 @@ import {
   Code2,
   Workflow,
   BrainCircuit,
+  Bot,
 } from 'lucide-react'
 
 import {
@@ -20,11 +21,31 @@ import {
   SiUpwork,
   SiThreads,
   SiDiscord,
+  SiReact,
+  SiTypescript,
+  SiJavascript,
+  SiVite,
+  SiSupabase,
+  SiPostgresql,
+  SiN8N,
+  SiMake,
+  SiGooglegemini,
+  SiAnthropic,
+  SiGithub,
+  SiGit,
+  SiDocker,
 } from 'react-icons/si'
+import { VscVscode } from 'react-icons/vsc'
 
 import ProjectCard from '../components/ProjectCard'
 import { projects } from '../data/projects'
 import Reveal from '../components/Reveal'
+
+const phrases = [
+  'Practical solutions.',
+  'Smarter business systems.',
+  'Meaningful digital experiences.',
+]
 
 const socialLinks = [
   {
@@ -65,9 +86,67 @@ const emailLink =
 const whatsappLink =
   'https://wa.me/639090168260?text=Hello%20Nur!%20I%27d%20like%20to%20discuss%20a%20project.'
 
+const technologies = [
+  { name: 'React', icon: SiReact, category: 'Development' },
+  { name: 'TypeScript', icon: SiTypescript, category: 'Development' },
+  { name: 'JavaScript', icon: SiJavascript, category: 'Development' },
+  { name: 'Vite', icon: SiVite, category: 'Development' },
+  { name: 'Supabase', icon: SiSupabase, category: 'Development' },
+  { name: 'PostgreSQL', icon: SiPostgresql, category: 'Development' },
+
+  { name: 'GoHighLevel', icon: Workflow, category: 'Automation & AI' },
+  { name: 'n8n', icon: SiN8N, category: 'Automation & AI' },
+  { name: 'Make', icon: SiMake, category: 'Automation & AI' },
+  { name: 'Gemini AI', icon: SiGooglegemini, category: 'Automation & AI' },
+  { name: 'Claude AI', icon: SiAnthropic, category: 'Automation & AI' },
+  { name: 'ChatGPT', icon: Bot, category: 'Automation & AI' },
+
+  { name: 'GitHub', icon: SiGithub, category: 'Tools & Workspace' },
+  { name: 'Git', icon: SiGit, category: 'Tools & Workspace' },
+  { name: 'VS Code', icon: VscVscode, category: 'Tools & Workspace' },
+  { name: 'Docker', icon: SiDocker, category: 'Tools & Workspace' },
+]
+
 function Home() {
+  const [phraseIndex, setPhraseIndex] = useState(0)
+  const [typedText, setTypedText] = useState('')
+  const [isDeleting, setIsDeleting] = useState(false)
+
   const location = useLocation()
 
+  // HERO HEADLINE TYPING EFFECT
+  useEffect(() => {
+    const currentPhrase = phrases[phraseIndex]
+    const isComplete = !isDeleting && typedText === currentPhrase
+
+    const typingSpeed = isComplete
+      ? 1600
+      : isDeleting
+        ? 45
+        : 90
+
+    const timer = window.setTimeout(() => {
+      if (isComplete) {
+        setIsDeleting(true)
+      } else if (isDeleting) {
+        if (typedText.length <= 1) {
+          setTypedText('')
+          setIsDeleting(false)
+          setPhraseIndex(
+            (previous) => (previous + 1) % phrases.length
+          )
+        } else {
+          setTypedText(currentPhrase.slice(0, typedText.length - 1))
+        }
+      } else {
+        setTypedText(currentPhrase.slice(0, typedText.length + 1))
+      }
+    }, typingSpeed)
+
+    return () => window.clearTimeout(timer)
+  }, [typedText, isDeleting, phraseIndex])
+
+  // NAVIGATION TO PORTFOLIO SECTIONS
   useEffect(() => {
     const section = location.state?.scrollTo
 
@@ -93,19 +172,22 @@ function Home() {
           {/* HERO CONTENT */}
           <div className="hero-content">
             <span className="eyebrow">
-              WEB DEVELOPMENT · AUTOMATION · AI
+              DIGITAL APPLICATIONS · BUSINESS SYSTEMS · AI AUTOMATION
             </span>
 
             <h1>
               Thoughtful technology.
               <br />
-              <span>Practical solutions.</span>
+              <span className="typing-headline">
+                {typedText}
+                <span className="typing-cursor">|</span>
+              </span>
             </h1>
 
             <p>
               I build digital applications, business systems, and
-              AI-powered workflows that help make everyday work
-              simpler, smarter, and more efficient.
+              AI-powered workflows that make everyday work simpler,
+              smarter, and more efficient.
             </p>
 
             <div className="hero-actions">
@@ -140,7 +222,7 @@ function Home() {
                 </div>
 
                 <div>
-                  <h3>Web Applications</h3>
+                  <h3>Digital Applications</h3>
                   <p>Functional digital experiences</p>
                 </div>
 
@@ -166,8 +248,8 @@ function Home() {
                 </div>
 
                 <div>
-                  <h3>AI & Automation</h3>
-                  <p>Intelligent workflow solutions</p>
+                  <h3>AI-Powered Workflows</h3>
+                  <p>Intelligent automation solutions</p>
                 </div>
 
                 <ArrowUpRight size={17} />
@@ -202,34 +284,62 @@ function Home() {
       {/* ABOUT SECTION */}
       <Reveal>
         <section id="about" className="about-section">
-          <div className="about-heading">
-            <span className="eyebrow">A LITTLE ABOUT ME</span>
-
-            <h2>
-              Technology is my foundation.
-              <br />
-              <span>Problem-solving is my approach.</span>
-            </h2>
-          </div>
 
           <div className="about-layout about-layout-with-photo">
-            <div className="about-photo">
-              <img
-                src={profilePhoto}
-                alt="Portrait of Nur, developer behind BuiltbyNur"
-              />
 
-              <div className="about-photo-caption">
-                <span>BUILT BY NUR</span>
-                <span>Curious by nature. Built with purpose.</span>
+            {/* ID CARD PORTRAIT */}
+            <div className="about-photo">
+
+              <div className="id-lanyard">
+                <span>BUILTBYNUR • CREATIVE TECHNOLOGY</span>
               </div>
+
+              <div className="id-connector">
+                <div className="id-ring" />
+                <div className="id-clip" />
+              </div>
+
+              <div className="id-card">
+                <div className="id-card-photo">
+                  <img
+                    src={profilePhoto}
+                    alt="Portrait of Nur, developer behind BuiltbyNur"
+                  />
+                </div>
+
+                <div className="id-card-info">
+                  <span className="id-card-label">
+                    DEVELOPER & AUTOMATION ENTHUSIAST
+                  </span>
+
+                  <h3>Jam Khalid</h3>
+                  <p>BUILT BY NUR</p>
+                </div>
+              </div>
+
             </div>
 
+            {/* ABOUT CONTENT */}
             <div className="about-copy">
+
+              <div className="about-heading">
+                <span className="eyebrow">A LITTLE ABOUT ME</span>
+
+                <h2>
+                  Technology is my foundation.
+                  <br />
+                  <span>Problem-solving is my approach.</span>
+                </h2>
+              </div>
+
               <div className="about-introduction">
                 <p>
-                  Hi, I'm <strong>Jam Khalid</strong>, though I go by Nur
-                  online. I'm a Computer Science graduate with experience
+                  Hi, I'm <strong>Jam Khalid</strong>, the person behind
+                  <i> BuiltbyNur </i>.
+                </p>
+
+                <p>
+                  I'm a Computer Science graduate with experience
                   across IT, digital operations, and business processes.
                   Over time, my curiosity has led me deeper into building
                   applications, connecting systems, and exploring how
@@ -248,8 +358,10 @@ function Home() {
               </div>
 
               <div className="about-details">
+
                 <div className="about-detail">
                   <span>01</span>
+
                   <div>
                     <h3>My Foundation</h3>
                     <p>
@@ -261,6 +373,7 @@ function Home() {
 
                 <div className="about-detail">
                   <span>02</span>
+
                   <div>
                     <h3>My Focus</h3>
                     <p>
@@ -272,6 +385,7 @@ function Home() {
 
                 <div className="about-detail">
                   <span>03</span>
+
                   <div>
                     <h3>My Approach</h3>
                     <p>
@@ -280,6 +394,7 @@ function Home() {
                     </p>
                   </div>
                 </div>
+
               </div>
             </div>
           </div>
@@ -304,6 +419,7 @@ function Home() {
               )
             })}
           </div>
+
         </section>
       </Reveal>
 
@@ -336,6 +452,73 @@ function Home() {
           ))}
         </div>
       </section>
+
+       {/* TECHNOLOGY MARQUEE */}
+      <section className="technology-marquee-section">
+        <p className="technology-marquee-label">
+          TOOLS THAT HELP BRING IDEAS TO LIFE
+        </p>
+
+        <div className="technology-marquee">
+          <div className="technology-track">
+            {[...technologies, ...technologies].map((tech, index) => {
+              const TechIcon = tech.icon
+
+              return (
+                <div
+                  className="marquee-item"
+                  key={`${tech.name}-${index}`}
+                  aria-hidden={index >= technologies.length}
+                >
+                  <TechIcon />
+                  <span>{tech.name}</span>
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* TECHNICAL TOOLKIT */}
+      <Reveal>
+        <section id="toolkit" className="toolkit-section">
+          <div className="section-heading">
+            <span className="eyebrow">MY TECH STACK</span>
+            <h2>
+              Technical <span>toolkit.</span>
+            </h2>
+            <p>
+              Technologies and tools I use to build applications,
+              connect systems, and explore practical solutions.
+            </p>
+          </div>
+
+          <div className="toolkit-groups">
+            {['Development', 'Automation & AI', 'Tools & Workspace'].map(
+              (category) => (
+                <div className="toolkit-group" key={category}>
+                  <h3>{category}</h3>
+
+                  <div className="toolkit-grid">
+                    {technologies
+                      .filter((tech) => tech.category === category)
+                      .map((tech) => {
+                        const TechIcon = tech.icon
+
+                        return (
+                          <div className="toolkit-item" key={tech.name}>
+                            <TechIcon />
+                            <span>{tech.name}</span>
+                          </div>
+                        )
+                      })}
+                  </div>
+                </div>
+              )
+            )}
+          </div>
+        </section>
+      </Reveal>
 
       {/* CONTACT SECTION */}
       <section id="contact" className="contact-section">
