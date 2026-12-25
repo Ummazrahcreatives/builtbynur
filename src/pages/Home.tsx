@@ -1,5 +1,5 @@
 
-import profilePhoto from '../assets/profile/nur-profile.jpg'
+import profilePhoto from '../assets/profile/nur-profile.png'
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 
@@ -281,143 +281,84 @@ function Home() {
         </p>
       </section>
 
+      
       {/* ABOUT SECTION */}
       <Reveal>
-        <section id="about" className="about-section">
+        <section id="about" className="about-section about-centered">
 
-          <div className="about-layout about-layout-with-photo">
+          <div className="about-centered-content">
 
-            {/* ID CARD PORTRAIT */}
-            <div className="about-photo">
+            <span className="eyebrow">A LITTLE ABOUT ME</span>
 
-              <div className="id-lanyard">
-                <span>BUILTBYNUR • CREATIVE TECHNOLOGY</span>
-              </div>
+            <h2 className="about-main-title">
+              HI, I'M JAM KHALID.
+            </h2>
 
-              <div className="id-connector">
-                <div className="id-ring" />
-                <div className="id-clip" />
-              </div>
+            <p className="about-tagline">
+              I enjoy turning ideas into practical digital solutions.
+            </p>
 
-              <div className="id-card">
-                <div className="id-card-photo">
-                  <img
-                    src={profilePhoto}
-                    alt="Portrait of Nur, developer behind BuiltbyNur"
-                  />
-                </div>
-
-                <div className="id-card-info">
-                  <span className="id-card-label">
-                    DEVELOPER & AUTOMATION ENTHUSIAST
-                  </span>
-
-                  <h3>Jam Khalid</h3>
-                  <p>BUILT BY NUR</p>
-                </div>
-              </div>
-
+            <div className="about-portrait">
+              <img
+                src={profilePhoto}
+                alt="Portrait of Jam Khalid, the person behind BuiltbyNur"
+              />
             </div>
 
-            {/* ABOUT CONTENT */}
-            <div className="about-copy">
+            <p className="about-name">
+              Jamerah Khalid <span>·</span> BuiltbyNur
+            </p>
 
-              <div className="about-heading">
-                <span className="eyebrow">A LITTLE ABOUT ME</span>
+            {/* SOCIAL LINKS */}
+            <div className="about-socials">
+              {socialLinks.map((social) => {
+                const SocialIcon = social.icon
 
-                <h2>
-                  Technology is my foundation.
-                  <br />
-                  <span>Problem-solving is my approach.</span>
-                </h2>
-              </div>
-
-              <div className="about-introduction">
-                <p>
-                  Hi, I'm <strong>Jam Khalid</strong>, the person behind
-                  <i> BuiltbyNur </i>.
-                </p>
-
-                <p>
-                  I'm a Computer Science graduate with experience
-                  across IT, digital operations, and business processes.
-                  Over time, my curiosity has led me deeper into building
-                  applications, connecting systems, and exploring how
-                  technology can solve practical problems.
-                </p>
-
-                <p>
-                  I enjoy learning by building, working through technical
-                  challenges, and turning ideas and requirements into
-                  functional digital solutions.
-                </p>
-
-                <a href="#projects" className="about-link">
-                  Explore my work <ArrowUpRight size={16} />
-                </a>
-              </div>
-
-              <div className="about-details">
-
-                <div className="about-detail">
-                  <span>01</span>
-
-                  <div>
-                    <h3>My Foundation</h3>
-                    <p>
-                      Computer Science, IT experience, and a
-                      problem-solving mindset.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="about-detail">
-                  <span>02</span>
-
-                  <div>
-                    <h3>My Focus</h3>
-                    <p>
-                      Web application development, business systems,
-                      and AI-powered automation.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="about-detail">
-                  <span>03</span>
-
-                  <div>
-                    <h3>My Approach</h3>
-                    <p>
-                      Continuous learning, thoughtful implementation,
-                      and practical solutions.
-                    </p>
-                  </div>
-                </div>
-
-              </div>
+                return (
+                  <a
+                    key={social.name}
+                    href={social.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={social.name}
+                    title={social.name}
+                    style={{ color: social.color }}
+                  >
+                    <SocialIcon size={20} />
+                  </a>
+                )
+              })}
             </div>
-          </div>
 
-          {/* SOCIAL LINKS */}
-          <div className="about-socials">
-            {socialLinks.map((social) => {
-              const SocialIcon = social.icon
+            <div className="about-bio">
+              <p>
+                I'm a Computer Science graduate who enjoys turning
+                ideas into practical digital solutions.
+              </p>
 
-              return (
-                <a
-                  key={social.name}
-                  href={social.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={social.name}
-                  title={social.name}
-                  style={{ color: social.color }}
-                >
-                  <SocialIcon size={21} />
-                </a>
-              )
-            })}
+              <p>
+                I've worked across IT, digital operations, and business
+                processes, and somewhere along the way, I discovered
+                how much I enjoy building things that make work a
+                little easier.
+              </p>
+
+              <p>
+                These days, I'm exploring web development, automation,
+                and AI — learning, experimenting, and creating along
+                the way.
+              </p>
+
+              <p>
+                I'm not here to make things complicated. I simply enjoy
+                finding better ways to make things work.
+              </p>
+            </div>
+
+            <a href="#projects" className="about-link">
+              Explore my work <ArrowUpRight size={16} />
+            </a>
+
           </div>
 
         </section>
