@@ -273,6 +273,7 @@ function Home() {
         </div>
       </section>
 
+      
       {/* INTRO STRIP */}
       <section className="intro-strip">
         <p>
@@ -280,6 +281,92 @@ function Home() {
           meaningful digital solutions.
         </p>
       </section>
+
+      {/* HOW I CAN HELP */}
+      <section id="services" className="services-section">
+        <div className="services-heading">
+          <span className="eyebrow">HOW I CAN HELP</span>
+
+          <h2>
+            Practical solutions for
+            <br />
+            <span>everyday challenges.</span>
+          </h2>
+
+          <p>
+            From building digital tools to connecting business systems,
+            I explore practical ways technology can make work simpler.
+          </p>
+        </div>
+
+        <div className="services-grid">
+          <article className="service-card">
+            <div className="service-icon">
+              <Code2 size={24} />
+            </div>
+
+            <span className="service-number">01 / BUILD</span>
+
+            <h3>Digital Applications</h3>
+
+            <p>
+              Websites and web applications designed to make information
+              accessible and everyday tasks easier to manage.
+            </p>
+
+            <span className="service-examples">
+              Websites · Web Apps · Database Integration
+            </span>
+          </article>
+
+          <article className="service-card">
+            <div className="service-icon">
+              <Workflow size={24} />
+            </div>
+
+            <span className="service-number">02 / SIMPLIFY</span>
+
+            <h3>Business Systems</h3>
+
+            <p>
+              Organized processes and connected tools that help businesses
+              manage leads, keep track of tasks, and reduce manual work.
+            </p>
+
+            <span className="service-examples">
+              CRM · Lead Management · Workflow Automation
+            </span>
+          </article>
+
+          <article className="service-card">
+            <div className="service-icon">
+              <BrainCircuit size={24} />
+            </div>
+
+            <span className="service-number">03 / AUTOMATE</span>
+
+            <h3>AI-Powered Workflows</h3>
+
+            <p>
+              Practical AI integrations that help process information,
+              support repetitive tasks, and create smarter workflows.
+            </p>
+
+            <span className="service-examples">
+              AI Integration · Lead Qualification · Automation
+            </span>
+          </article>
+        </div>
+
+        <div className="services-footer">
+          <p>Not sure what your business needs?</p>
+          <a href="#contact" className="about-link">
+            Let's figure it out together <ArrowUpRight size={16} />
+          </a>
+        </div>
+      </section>
+
+      {/* ABOUT SECTION */}
 
       
       {/* ABOUT SECTION */}
