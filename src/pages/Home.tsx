@@ -246,8 +246,8 @@ function Home() {
                 </div>
 
                 <div>
-                  <h3>AI-Powered Workflows</h3>
-                  <p>Intelligent automation solutions</p>
+                  <h3>AI Automation</h3>
+                  <p>Practical automation and AI integrations</p>
                 </div>
 
                 <ArrowUpRight size={17} />
