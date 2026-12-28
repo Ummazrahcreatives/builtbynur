@@ -185,9 +185,7 @@ function Home() {
             </h1>
 
             <p>
-              I build digital applications, business systems, and
-              AI-powered workflows that make everyday work simpler,
-              smarter, and more efficient.
+              I work on digital applications, business systems, and AI-powered workflows, exploring practical ways to make everyday work simpler, smarter, and more efficient.
             </p>
 
             <div className="hero-actions">
@@ -294,8 +292,7 @@ function Home() {
           </h2>
 
           <p>
-            From building digital tools to connecting business systems,
-            I explore practical ways technology can make work simpler.
+            From developing digital applications to connecting business tools, I enjoy exploring and building practical solutions that help simplify everyday tasks and business processes.
           </p>
         </div>
 
@@ -305,15 +302,13 @@ function Home() {
               <Code2 size={24} />
             </div>
 
-            <span className="service-number">01 / BUILD</span>
+            <span className="service-number">01 / DEVELOP</span>
 
-            <h3>Digital Applications</h3>
+            <h3>Websites & Web Applications</h3>
 
             <p>
-              Websites and web applications designed to make information
-              accessible and everyday tasks easier to manage.
-            </p>
-
+            Websites and functional web applications designed to improve user experiences, organize information, and simplify everyday tasks.
+    </p>
             <span className="service-examples">
               Websites · Web Apps · Database Integration
             </span>
@@ -324,17 +319,16 @@ function Home() {
               <Workflow size={24} />
             </div>
 
-            <span className="service-number">02 / SIMPLIFY</span>
+            <span className="service-number">02 / ORGANIZE</span>
 
-            <h3>Business Systems</h3>
+            <h3>CRM Setup & Lead Management</h3>
 
             <p>
-              Organized processes and connected tools that help businesses
-              manage leads, keep track of tasks, and reduce manual work.
+              Organized CRM systems that help businesses capture inquiries, manage contacts, track leads, and create more structured follow-up processes.
             </p>
 
             <span className="service-examples">
-              CRM · Lead Management · Workflow Automation
+              GoHighLevel · CRM Setup · Lead Management · Follow-up Systems
             </span>
           </article>
 
@@ -345,15 +339,14 @@ function Home() {
 
             <span className="service-number">03 / AUTOMATE</span>
 
-            <h3>AI-Powered Workflows</h3>
+            <h3>Workflow Automation & AI Integrations</h3>
 
             <p>
-              Practical AI integrations that help process information,
-              support repetitive tasks, and create smarter workflows.
+              Connected workflows and practical AI integrations that help reduce repetitive tasks, process information, and streamline business operations.
             </p>
 
             <span className="service-examples">
-              AI Integration · Lead Qualification · Automation
+              n8n ·Make ·AI Integration · WorkflowAutomation
             </span>
           </article>
         </div>
